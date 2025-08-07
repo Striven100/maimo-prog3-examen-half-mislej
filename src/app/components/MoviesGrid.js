@@ -1,12 +1,9 @@
 import Card from '@/app/components/Card';
 
-export default function MoviesGrid({ movies, loading }) {
+export default function MoviesGrid({ movies, loading, id }) {
   return (
     <div className='grid'>
-      {
-        //2. Borrar este comentario y completar el código para mostrar las películas
-        
-      }
+      <Card movies={movies} id={id} />
     </div>
   );
 }
